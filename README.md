@@ -6,5 +6,5 @@
 
 Entry for the make.fun byte golf bounty
 (`u-hazel-marten-61-8892-byte-golf-reverse-every-line-d1a742f9`).
-`main.ts` reverses every line by Unicode code point, working
-on the UTF-8 bytes directly. Standard library only, MIT.
+`main.ts` reverses every line by Unicode code point.
+Standard library only, MIT.
